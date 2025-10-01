@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box; 
+}
+
+/*Font*/
+
+body{
+    background-color: #F8F1E7;
+    margin: 0px;
+    padding: 0px;
+    font-family: "Lexend", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #2D2D2D;
+}
+#name{
+    padding-left: 50px;
+    font-family: "Righteous";
+    font-size: 1.4rem;
+}
+header{
+    background-color: #E26A2C;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+#navigation{
+    text-align: end;    
+    padding-top: 2.68rem;
+    padding-bottom: 2.68rem;
+    padding-right: 2.68rem;
+    font-size:large;
+}
+main {
+    overflow:auto;
+}
+h3{
+    width: 17.07rem;
+    height: 2.68rem;
+    font-size: 1.5rem;
+    padding-bottom: 5.36rem;
+    color: #682808;
+}
+.nav{
+    padding-left: 0.53rem;
+
+}
+a{
+    color: #5A3E36;
+    text-decoration: none;
+    font-weight: bold;
+}
+i{
+    padding-left: 0.53rem;
+    color: #5A3E36;
+}
+#splash{
+    align-items:left;
+    height: 26.78rem;
+    padding-left: 2.68rem;
+    padding-bottom: 4.36rem;
+    padding-top: 4.36rem;
+    background-image: url(home_page/splash.jpg);
+    background-size:cover;
+    background-position: center center;
+}
+footer{
+    background-color: #E26A2C;
+    font-weight: bold;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 1.1rem;
+    text-align: center;
+}
+.button{
+    background-color: #e8a17e;
+    border-radius: 1.34rem;
+    width: 10.64rem;
+    height: 2.78rem;
+    border: none;
+    font-size: large;
+ }
+ .button:hover{
+    background-color:#E26A2C;
+ }
+
+/* Section*/
+h4{
+    text-align: center;
+    font-size:larger;
+}
+.side_nav {
+    background-color: #e8a17e;
+    position: fixed;
+    width: 20%;
+}
+li:hover{
+    background-color: #A8C9A5;
+}
+figcaption{
+    padding-top: 1.07rem;
+}
+ul {
+    list-style-type: none;
+}
+.store_services{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    background-color: #A8C9A5;
+    padding-bottom: 2.68rem;
+    padding-top: 2.68rem;
+}
+.store{
+    float:right;
+    /* display: inline-block; */
+    width: 80%;
+
+}
+.store_grid {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;  
+
+}
+.buy-button{
+    background-color: #e8a17e;
+    border-radius: 2.34rem;
+    width: 6.96rem;
+    height: 2.68rem;
+    border: none;
+    font-size: medium;
+ }
+ .buy-button:hover{
+    background-color: #A8C9A5;
+ }
+/*Information*/
+.center{
+    float: none;
+}
+.floating_left{
+    float: left;
+    margin: 1.61rem 1.61rem;
+}
+.floating_right{
+    float: right;
+    margin: 1.61rem 1.61rem;
+
+}
+h2{
+    margin: 0 auto;
+    width: 30%;
+    display:block;
+    text-align: center;
+    padding-top: 2.68rem;
+    padding-bottom: 1.34rem;
+    font-size:xx-large;
+}
+.store_img{
+    display: grid;
+    text-align:center;  
+
+}
+.text{
+    padding: 1.07rem 5.36rem;
+    font-size: 1.1rem;
+}
+
